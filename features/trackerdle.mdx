@@ -8,7 +8,7 @@ Trackerdle is a guess-the-song game built on the trackers. Every tracker has one
 ## How to play
 
 1. Run `/trackerdle play` and pick a `tracker`. Picking one is free. Leave it blank to use your server's default or your own (`/artist mine`), which needs premium.
-2. Guess a song with `/trackerdle guess`. The `song` option suggests songs from that tracker's Unreleased sheet as you type, and it also matches alternate titles.
+2. Guess a song with `/trackerdle guess`. The `song` option suggests songs from that tracker's Unreleased sheet as you type, and it also matches aliases.
 3. Read the hints, then guess again. Use them together: songs from the same session often share an era, producers and date.
 4. Win by guessing the song, or lose after 8 wrong guesses. Either way you see the song's normal card from the tracker.
 
@@ -55,7 +55,7 @@ A song can have several versions in a tracker, tagged like `Song [V1]`, `Song [V
 - **Which version you guess.** Pick one from the suggestions, such as `Song [V2]`, or type it. A guess without a tag is the song's newest version. A song with only one version has nothing to pick.
 - **Hints about the version you guessed.** Era, Surfaced and Length use the version you named, and compare it with the closest version of the mystery song. The guess shows its version, like `Mar 2021 · V2`. When the song's other versions are in other eras, the Era hint adds `(+1 era)` so you know they are elsewhere.
 - **Hints about the whole song.** Credits, Type and Available look at the whole song: every version's producers and features, the newest version's type and the best version's availability.
-- **Untagged rows are their own song.** A row with no version tag is never merged into a tagged song with the same name. Different songs with the same name are told apart in the suggestions by their era, an alternate title or a producer, like `Blue · New Shoes`.
+- **Untagged rows are their own song.** A row with no version tag is never merged into a tagged song with the same name. Different songs with the same name are told apart in the suggestions by their era, an alias or a producer, like `Blue · New Shoes`.
 
 ## Unlimited mode
 
