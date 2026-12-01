@@ -13,10 +13,15 @@ Updates to Soundcheck, newest first. Ask about any of them in the [support serve
 - `/tracker` song suggestions now find aliases too: typing "hold me tight" on the Yeat tracker suggests "Ughh". Works in `/tracker unreleased`, `released`, `search`, `musicvideos`, `albumcopies`, `tracklists`, `art` and `samples`, and in `/play` with a tracker picked.
 - `/tracker`, `/snippets`, `/surface` and Song of the Day cards: "Alternate Name" is now "Alias" ("Aliases" for several).
 - `/surface`: the `altnames` option is now `aliases`.
+- `/tracker` song cards: performers ("perf."), executive producers, composers, directors, vocals ("voc.") and additional engineers written in a song's name have their own lines instead of showing as aliases. Performers can be searched with the `artist` option.
+- `/tracker` song cards: notes like "[Unfinished]" or "[Deep Voice]" show beside the title instead of as aliases, and file names written under a title show as "OG File Name".
 
 ### Fixes
 
 - `/tracker` song cards: engineers written as "engineer." in a sheet show under Engineer instead of as another name of the song ("eng." already did).
+- `/tracker` song cards and search: credits written as "(by Artist feat. X)", "Prod.by", "ft.", "prod X", on the title line, with a bracket missing or split over two lines, or two in one bracket are read correctly. Empty ones like "(feat. )" are ignored, and an alias like "Without You" is no longer read as artists.
+- `/tracker` producer search, `stats` and `producer`: "??" no longer counts as a producer, the same name with invisible characters is one producer, and "Prod Pink" keeps its full name.
+- `/tracker stats` and `/trackerdle`: versions of a song are no longer kept apart by credits or notes that were read as aliases.
 
 </Update>
 
