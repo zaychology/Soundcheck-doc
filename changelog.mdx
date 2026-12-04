@@ -14,12 +14,17 @@ Updates to Soundcheck, newest first. Ask about any of them in the [support serve
 - `/trackerdle` game window: opens on a home screen with your server's tracker, your own and the ones you played before, each showing how far you got today. The tracker picker lists every tracker, A to Z, with a search box.
 - `/trackerdle` game window: once you're done, tabs show your Result (with Copy result, Copy tracker link and the time to the next song), Stats, the server's Leaders and your History of past days with their colours. The link button beside the tracker's name copies its sheet link at any time.
 - `/trackerdle` game window: finishing a game posts a "was playing" card in that channel with everyone's results and a Play now button. Later players in the same channel are added to the same card.
+- `/trackerdle` game window: **Play another ⭐** on the Result tab starts Unlimited (random songs from that tracker, premium) right in the game, with its own board and Result.
 - `/trackerdle` reminders: at midnight (New York time) a channel with recent Trackerdle cards gets one "A new Trackerdle is ready" message pinging those players. Press Stop reminders on it to turn them off for you in every server.
 
 ### Changed
 
-- `/trackerdle play` is now `/trackerdle`. Set `chat` to True to play on the private in-chat board instead of the game window. Unlimited stays `mode:Unlimited`.
+- `/trackerdle play` is now `/trackerdle`, with no options: you pick the tracker and Unlimited inside the game. If the game window can't open, a private menu in the chat lets you pick your server's tracker, your own, one you played before or search for any other, then play on the in-chat board.
 - `/trackerdle guess`, `/trackerdle stats`, `/trackerdle leaderboard` and `/trackerdle history` are now buttons on the in-chat board. Guess opens a text box and updates the board in place, and a guess that isn't a song suggests the closest titles.
+
+### Fixes
+
+- `/trackerdle` game window: the + button in the bottom bar sits in the middle of its circle, and the Result tab's buttons are all the same size.
 
 </Update>
 
