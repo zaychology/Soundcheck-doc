@@ -7,12 +7,39 @@ Trackerdle is a guess-the-song game built on the trackers. Every tracker has one
 
 ## How to play
 
-1. Run `/trackerdle play` and pick a `tracker`. Picking one is free. Leave it blank to use your server's default or your own (`/artist mine`), which needs premium.
-2. Guess a song with `/trackerdle guess`. The `song` option suggests songs from that tracker's Unreleased sheet as you type, and it also matches aliases.
-3. Read the hints, then guess again. Use them together: songs from the same session often share an era, producers and date.
-4. Win by guessing the song, or lose after 8 wrong guesses. Either way you see the song's normal card from the tracker.
+Run `/trackerdle` and pick a `tracker`. Picking one is free. Leave it blank to use your server's default or your own (`/artist mine`), which needs premium.
 
-Your board is private, so only you see it. Boards are played with slash commands only. A song you already guessed can't be guessed again, and a guess that isn't a song in the sheet doesn't use up a try.
+Read the hints after each guess, then guess again. Use them together: songs from the same session often share an era, producers and date. You win by guessing the song, or lose after 8 wrong guesses.
+
+A song you already guessed can't be guessed again, and a guess that isn't a song in the sheet doesn't use up a try. Your board is the same in every server and in the game window or the chat.
+
+### In the game window
+
+`/trackerdle` opens the game in its own window inside Discord, on desktop and on your phone. You can also open it from Soundcheck in the App Launcher.
+
+- The board is drawn like a tracker sheet: one row per guess, one coloured tile per hint.
+- The guess box suggests songs from the tracker's Unreleased sheet as you type, aliases too.
+- Once you're done, tabs replace the guess box:
+  - **Board** is your guesses.
+  - **Result** is the song's details, **Copy result** (a spoiler-free grid to paste anywhere) and the time until the next song.
+  - **Stats** is your record on that tracker.
+  - **Leaders** is the server's top 20 players on that tracker, plus you if you're further down.
+  - **History** is your last 30 days on that tracker. Tap a day you played to see its colours.
+- Finishing a game posts a card in the channel you opened it from: who played and how they did, with a **Play now** button. Everyone who plays from that channel that day is added to the same card.
+
+The game window plays the daily song only. For Unlimited, use the in-chat board.
+
+### In the chat
+
+Run `/trackerdle` with `chat` set to True to play on a private board in the chat instead. Only you see it. Its buttons do the rest:
+
+- **Guess** opens a text box. Type a song and the board updates in place. A guess that isn't a song suggests the closest titles.
+- **Stats**, **Leaderboard** and **History** show that tracker's panels, privately.
+- When the board is finished you see the song's normal card from the tracker, and **Share** posts your result in the channel.
+
+### Daily reminders
+
+At midnight New York time, a channel with Trackerdle cards from the last 3 days gets one "A new Trackerdle is ready" message that pings those cards' players, with a Play button per tracker. Press **Stop reminders** on it to stop them for you in every server.
 
 The mystery song is picked from the tracker's notable songs: names with an emoji in front, or songs listed in its Best Of or Grails tab. A tracker with fewer than 20 of those uses every named Unreleased song instead. Placeholder names like "???" or "Untitled" are never picked.
 
@@ -52,7 +79,7 @@ After 5 wrong guesses the board adds a clue about the title: the first letter an
 A song can have several versions in a tracker, tagged like `Song [V1]`, `Song [V2]` and `Song [V3]`. They are one song to Trackerdle.
 
 - **Winning.** Guessing any version of the mystery song wins.
-- **Which version you guess.** Pick one from the suggestions, such as `Song [V2]`, or type it. A guess without a tag is the song's newest version. A song with only one version has nothing to pick.
+- **Which version you guess.** Pick one from the suggestions in the game window, such as `Song [V2]`, or type it. A guess without a tag is the song's newest version. A song with only one version has nothing to pick.
 - **Hints about the version you guessed.** Era, Surfaced and Length use the version you named, and compare it with the closest version of the mystery song. The guess shows its version, like `Mar 2021 · V2`. When the song's other versions are in other eras, the Era hint adds `(+1 era)` so you know they are elsewhere.
 - **Hints about the whole song.** Credits, Type and Available look at the whole song: every version's producers and features, the newest version's type and the best version's availability.
 - **Untagged rows are their own song.** A row with no version tag is never merged into a tagged song with the same name. Different songs with the same name are told apart in the suggestions by their era, an alias or a producer, like `Blue · New Shoes`.
@@ -61,21 +88,21 @@ A song can have several versions in a tracker, tagged like `Song [V1]`, `Song [V
 
 Once you finish today's board for a tracker, win or lose, you can keep playing random songs from it.
 
-- Press **Play another** on the finished board, or run `/trackerdle play` with `mode` set to Unlimited. Unlimited needs server or user [Premium](/administration/premium) to start, and today's song for that tracker finished first.
+- Press **Play another** on the finished in-chat board, or run `/trackerdle` with `mode` set to Unlimited. Unlimited needs server or user [Premium](/administration/premium) to start, and today's song for that tracker finished first.
 - The song is a random one from the same pool as the daily. It is never today's answer, and it avoids your last few Unlimited songs.
-- Boards work the same: private, 8 guesses, the same hints. `/trackerdle guess` goes to your Unlimited board once you have finished today's song and an Unlimited board is in progress.
+- Boards work the same: private, in the chat, 8 guesses, the same hints. The Unlimited board's **Guess** button goes to that board.
 - You have one Unlimited board per tracker at a time. If you start a new one while the old one has guesses but isn't finished, the old one counts as a loss.
-- Unlimited never changes your streak, daily stats or the leaderboard. It has its own section in `/trackerdle stats`: played, wins, win rate, average guesses per win, fastest win and average win time.
+- Unlimited never changes your streak, daily stats or the leaderboard. It has its own section in the board's **Stats**: played, wins, win rate, average guesses per win, fastest win and average win time.
 - **Share** works too. The grid says Unlimited and has no day, so it can't be mistaken for the daily.
 
 ## Stats, streaks and the leaderboard
 
-- `/trackerdle stats` shows, per tracker, games played, win rate, your current and best streak, and how many wins took each number of guesses, plus your fastest win and average win time. Leave `tracker` blank to see every tracker you've played.
+- **Stats** shows your games played on that tracker, win rate, your current and best streak, and how many wins took each number of guesses, plus your fastest win and average win time.
 - Your streak counts days in a row with a win. A missed day or a loss ends it.
 - A daily board you start and don't finish counts as a loss once the day is over.
-- `/trackerdle leaderboard` ranks everyone who has played in the server: most wins first, then the fewest guesses per win. It has 10 players per page, and `tracker` narrows it to one tracker.
-- `/trackerdle history` lists your past boards. With a `tracker` it lists every past day's answer, played or not. Open a day to see its board.
+- The leaderboard ranks everyone who has played in the server: most wins first, then the fewest guesses per win. The board's **Leaderboard** button shows 10 players per page; the game window's **Leaders** tab shows the top 20.
+- **History** lists every past day's answer on that tracker, played or not. Open a day to see its board.
 
 ## Sharing
 
-When a board is finished, **Share** posts a spoiler-free result in the channel: the tracker, the day, your score and a grid of squares, with no song names. It is posted as its own message.
+When an in-chat board is finished, **Share** posts a spoiler-free result in the channel: the tracker, the day, your score and a grid of squares, with no song names. It is posted as its own message. In the game window, **Copy result** copies the same grid, and the channel card is posted for you.
