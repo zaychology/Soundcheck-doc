@@ -7,7 +7,7 @@ Trackerdle is a guess-the-song game built on the trackers. Every tracker has one
 
 ## How to play
 
-Run `/trackerdle` and pick a `tracker`. Picking one is free. Leave it blank to use your server's default or your own (`/artist mine`), which needs premium.
+Run `/trackerdle`. It has no options: you pick the tracker inside the game, and picking any tracker is free.
 
 Read the hints after each guess, then guess again. Use them together: songs from the same session often share an era, producers and date. You win by guessing the song, or lose after 8 wrong guesses.
 
@@ -17,24 +17,22 @@ A song you already guessed can't be guessed again, and a guess that isn't a song
 
 `/trackerdle` opens the game in its own window inside Discord, on desktop and on your phone. You can also open it from Soundcheck in the App Launcher.
 
-- It opens on a **home screen**: your server's tracker (set with `/artist set`), your own (`/artist mine`) and the trackers you played before. Each one shows how far you got today, so you can pick up where you left off. **Find another tracker** lists every tracker, A to Z, with a search box. If you picked a `tracker` in `/trackerdle`, the game opens straight on it.
+- It opens on a **home screen**: your server's tracker (set with `/artist set`), your own (`/artist mine`) and the trackers you played before. Each one shows how far you got today, so you can pick up where you left off. **Find another tracker** lists every tracker, A to Z, with a search box. A channel card's **Play now** button opens the game straight on its tracker.
 - The home button in the bottom bar takes you back, and the trackers you played this time stay there as tabs.
 - The board is drawn like a tracker sheet: one row per guess, one coloured tile per hint.
 - The guess box suggests songs from the tracker's Unreleased sheet as you type, aliases too.
 - Once you're done, tabs replace the guess box:
   - **Board** is your guesses.
-  - **Result** is the song's details, **Copy result** (a spoiler-free grid to paste anywhere), **Copy tracker link** and the time until the next song.
+  - **Result** is the song's details, **Copy result** (a spoiler-free grid to paste anywhere), **Copy tracker link**, **Play another ⭐** (Unlimited, below) and the time until the next song.
   - **Stats** is your record on that tracker.
   - **Leaders** is the server's top 20 players on that tracker, plus you if you're further down.
   - **History** is your last 30 days on that tracker. Tap a day you played to see its colours.
 - The link button beside the tracker's name at the top copies the link to its sheet.
 - Finishing a game posts a card in the channel you opened it from: who played and how they did, with a **Play now** button. Everyone who plays from that channel that day is added to the same card.
 
-The game window plays the daily song only. For Unlimited, use the in-chat board.
-
 ### In the chat
 
-Run `/trackerdle` with `chat` set to True to play on a private board in the chat instead. Only you see it. Its buttons do the rest:
+If the game window can't open (for example on an older Discord app), `/trackerdle` shows a private menu in the chat instead. It lists your server's tracker, your own and the ones you played before, each with how far you got today, and a **Search** button to type any other tracker. Pick one to play on a private board in the chat. Only you see it. Its buttons do the rest:
 
 - **Guess** opens a text box. Type a song and the board updates in place. A guess that isn't a song suggests the closest titles.
 - **Stats**, **Leaderboard** and **History** show that tracker's panels, privately.
@@ -91,11 +89,11 @@ A song can have several versions in a tracker, tagged like `Song [V1]`, `Song [V
 
 Once you finish today's board for a tracker, win or lose, you can keep playing random songs from it.
 
-- Press **Play another** on the finished in-chat board, or run `/trackerdle` with `mode` set to Unlimited. Unlimited needs server or user [Premium](/administration/premium) to start, and today's song for that tracker finished first.
+- Press **Play another ⭐** on the Result tab in the game window, or on the finished in-chat board. Unlimited needs server or user [Premium](/administration/premium) to start, and today's song for that tracker finished first.
 - The song is a random one from the same pool as the daily. It is never today's answer, and it avoids your last few Unlimited songs.
-- Boards work the same: private, in the chat, 8 guesses, the same hints. The Unlimited board's **Guess** button goes to that board.
+- Boards work the same: private, 8 guesses, the same hints. In the game window the top bar says **Unlimited ⭐**, its Result has **Play another ⭐** for the next song and **Back to today's song**. In the chat, the Unlimited board's **Guess** button goes to that board.
 - You have one Unlimited board per tracker at a time. If you start a new one while the old one has guesses but isn't finished, the old one counts as a loss.
-- Unlimited never changes your streak, daily stats or the leaderboard. It has its own section in the board's **Stats**: played, wins, win rate, average guesses per win, fastest win and average win time.
+- Unlimited never changes your streak, daily stats or the leaderboard. It has its own section in the in-chat board's **Stats**: played, wins, win rate, average guesses per win, fastest win and average win time. In the game window, its Result shows how many you played and won.
 - **Share** works too. The grid says Unlimited and has no day, so it can't be mistaken for the daily.
 
 ## Stats, streaks and the leaderboard
