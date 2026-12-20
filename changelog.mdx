@@ -8,11 +8,22 @@ Updates to Soundcheck, newest first. Ask about any of them in the [support serve
 
 <Update label="December 20, 2026">
 
+### New features
+
+- `/trackerdle stats`, `/trackerdle leaderboard` and `/trackerdle history` are back as commands, each with an optional `tracker` (blank = all of them). The game itself is `/trackerdle play`.
+- `/trackerdle channel`: server managers pick the channel for Trackerdle cards and the daily results. Until then, the channel of the server's first game is used.
+
 ### Changed
 
+- `/trackerdle`: a server now has one "was playing" card per tracker per day, in its Trackerdle channel. It appears on the first guess and updates after every guess from anyone in the server, wherever they opened the game. Empty rows show the guesses not made yet.
+- `/trackerdle`: the midnight reminder is now one results message per server, as a reply to yesterday's card: your server's streak, yesterday's grids and everyone's score, best first with a 👑. It only pings the people who played yesterday, so a day nobody played sends nothing the next day.
 - `/tracker`: song cards show availability on one line with matching icons, like "Full · CD Quality", and quality as a battery that fills up with better audio. Values the cards didn't know before (Stem Bounce, Self-Bounce, Cut, Vocals Only, Dolby Atmos, HD, Performance and others) get icons too, and anything new still gets a neutral dot. A song with no audio (Confirmed, Rumored) no longer repeats "Not Available".
 - `/tracker`: song cards list their dates (File Date, Leak Date, First Preview…) under Additional Information instead of a separate Dates section.
 - `/leakedcx`: posts get the accent colour of every LEAKED.CX prefix, including Announcement, Megathread, Discussion, Edit, Remaster, AI Edit, Groupbuy and the newer artists (Chief Keef, Destroy Lonely, OsamaSon, Chappell Roan, SZA, Sabrina Carpenter…), instead of grey.
+
+### Fixes
+
+- `/trackerdle`: the game window writes "the Yeat Tracker" with a capital T, like everywhere else.
 
 </Update>
 
