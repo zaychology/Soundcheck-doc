@@ -12,6 +12,10 @@ Updates to Soundcheck, newest first. Ask about any of them in the [support serve
 
 - `/trackerdle stats`, `/trackerdle leaderboard` and `/trackerdle history` are back as commands, each with an optional `tracker`. The game itself is `/trackerdle play`.
 - `/trackerdle channel`: server managers pick the channel for Trackerdle cards and the daily results. Until then, the channel of the server's first game is used.
+- `/leakedcx setup`: each channel can now be filtered. Pick tags (only Leak, OG File, Snippet…) and words (only threads mentioning "carti, yeat", never ones mentioning "ai"). Recent threads posted on save follow the filter too.
+- `/download`: imgur.gg, pixeldrain, Google Drive and catbox links now work, also with `@Soundcheck <link>` and the "Download media" menu. Tracker song cards offer the download button for these links too.
+- `/music shuffle`, `/music loop`, `/music remove`, `/music move`, `/music clear`, `/music seek` and `/music volume`: shuffle the queue, loop a song or the whole queue, take songs out or move them, jump to a time and set the volume. The now-playing card has Shuffle and Loop buttons, and loop and volume stay after a restart.
+- `/grail`: a `search` option shows only the grails with those words, and `tracker` + `song` add a song picked from a tracker to your list.
 
 ### Changed
 
@@ -20,6 +24,7 @@ Updates to Soundcheck, newest first. Ask about any of them in the [support serve
 - `/trackerdle stats`, `/trackerdle leaderboard` and `/trackerdle history` show one tracker at a time, with a menu to switch tracker (blank picks your server's tracker, or the one played most). Their headings use your username, and the leaderboard drops the server icon.
 - `/tracker`: song cards show availability on one line with matching icons, like "Full · CD Quality", and quality as a battery that fills up with better audio. Values the cards didn't know before (Stem Bounce, Self-Bounce, Cut, Vocals Only, Dolby Atmos, HD, Performance and others) get icons too, and anything new still gets a neutral dot. A song with no audio (Confirmed, Rumored) no longer repeats "Not Available".
 - `/tracker`: song cards list their dates (File Date, Leak Date, First Preview…) under Additional Information instead of a separate Dates section.
+- `/grail`: **Add** is always on your own card and adds to your list instead of replacing it (repeats are skipped). A list holds up to 200 grails.
 - `/leakedcx`: posts get the accent colour of every LEAKED.CX prefix, including Announcement, Megathread, Discussion, Edit, Remaster, AI Edit, Groupbuy and the newer artists (Chief Keef, Destroy Lonely, OsamaSon, Chappell Roan, SZA, Sabrina Carpenter…), instead of grey.
 
 ### Fixes
