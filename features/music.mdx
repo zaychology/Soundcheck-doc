@@ -43,6 +43,15 @@ YouTube, Spotify and Apple Music links can't be played yet. Use the song's name 
 | `/music pause` | Pauses the music |
 | `/music resume` | Carries on after a pause |
 | `/music stop` | Stops the music, clears the queue and leaves |
+| `/music shuffle` | Shuffles the songs up next |
+| `/music loop` | Loops the song, the whole queue (finished songs go back to the end), or turns looping off |
+| `/music remove` | Takes a song out of the queue (pick it by its number) |
+| `/music move` | Moves a song to another place in the queue (1 = next) |
+| `/music clear` | Removes every song up next; the current one keeps playing |
+| `/music seek` | Jumps to a time in the song, like `1:30` |
+| `/music volume` | Sets the volume for everyone listening, from 1 to 150 (100 is normal) |
+
+The now-playing card also has **Shuffle** and **Loop** buttons (Loop goes Off, Song, Queue). Loop and volume are kept if the bot restarts. Skip while a song loops goes to the next song.
 
 Skip, pause, resume and stop work for members in the same voice channel as Soundcheck.
 
