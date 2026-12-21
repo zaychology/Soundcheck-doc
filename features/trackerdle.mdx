@@ -7,7 +7,7 @@ Trackerdle is a guess-the-song game built on the trackers. Every tracker has one
 
 ## How to play
 
-Run `/trackerdle play`. It has no options: you pick the tracker inside the game, and picking any tracker is free.
+Run `/trackerdle classic` (or `/trackerdle audio` for Audio mode). It has no options: you pick the tracker inside the game, and picking any tracker is free.
 
 Read the hints after each guess, then guess again. Use them together: songs from the same session often share an era, producers and date. You win by guessing the song, or lose after 8 wrong guesses.
 
@@ -15,7 +15,7 @@ A song you already guessed can't be guessed again, and a guess that isn't a song
 
 ### In the game window
 
-`/trackerdle play` opens the game in its own window inside Discord, on desktop and on your phone. You can also open it from Soundcheck in the App Launcher.
+`/trackerdle classic` opens the game in its own window inside Discord, on desktop and on your phone. You can also open it from Soundcheck in the App Launcher, which opens on the mode you played last.
 
 - It opens on a **home screen**: your server's tracker (set with `/artist set`), your own (`/artist mine`) and the trackers you played before. Each one shows how far you got today, so you can pick up where you left off. **Find another tracker** lists every tracker, A to Z, with a search box. A channel card's **Play now** button opens the game straight on its tracker.
 - The home button in the bottom bar takes you back, and the trackers you played this time stay there as tabs.
@@ -31,7 +31,7 @@ A song you already guessed can't be guessed again, and a guess that isn't a song
 
 ### In the chat
 
-If the game window can't open (for example on an older Discord app), `/trackerdle play` shows a private menu in the chat instead. It lists your server's tracker, your own and the ones you played before, each with how far you got today, and a **Search** button to type any other tracker. Pick one to play on a private board in the chat. Only you see it. Its buttons do the rest:
+If the game window can't open (for example on an older Discord app), `/trackerdle classic` shows a private menu in the chat instead. It lists your server's tracker, your own and the ones you played before, each with how far you got today, and a **Search** button to type any other tracker. Pick one to play on a private board in the chat. Only you see it. Its buttons do the rest:
 
 - **Guess** opens a text box. Type a song and the board updates in place. A guess that isn't a song suggests the closest titles.
 - **Stats**, **Leaderboard** and **History** show that tracker's panels, privately. They are also commands: `/trackerdle stats`, `/trackerdle leaderboard` and `/trackerdle history`, each with an optional tracker. They show one tracker at a time, with a menu to switch (blank picks your server's tracker, or the one played most).
@@ -41,7 +41,7 @@ If the game window can't open (for example on an older Discord app), `/trackerdl
 
 Each server has a Trackerdle channel: the channel its first game was opened from, or the one a server manager picks with `/trackerdle channel #channel`. Run `/trackerdle channel` with no channel to see the current one.
 
-- The first guess of the day on a tracker posts a "was playing" card there: a picture of everyone's grid with their avatar, no song names, and a **Play now** button. Every guess by anyone in the server updates the same card, wherever they opened the game (the game window from any channel, the App Launcher or the chat board). Empty rows show the guesses not made yet. Each tracker played that day gets its own card.
+- The first guess of the day on a tracker posts a "was playing" card there: the tracker and the day, a picture of everyone's grid with their avatar (no song names), each player's score so far, and a **Play now** button. Every guess by anyone in the server updates the same card, wherever they opened the game (the game window from any channel, the App Launcher or the chat board). Empty rows show the guesses not made yet. Each tracker played that day gets its own card.
 - At midnight New York time, a server where someone played yesterday gets one results message, as a reply to yesterday's card: the server's streak (days in a row with at least one player), yesterday's grids, and everyone's score, best first with a 👑 on the best one. It pings only the people who played yesterday. A day nobody plays sends nothing the next day, and the streak starts over.
 - Today's first card replies to that message. Press **Stop reminders** on it to stop being pinged in every server. You're still listed.
 
@@ -50,6 +50,19 @@ The mystery song is picked from the tracker's notable songs: names with an emoji
 A tracker's daily song never repeats one of its recent answers. The wait is three quarters of the pool in days, up to a year: a pool of 20 songs goes 15 days, a big one up to 365.
 
 Finished boards show how long they took ("Time · 2m 14s", from your first open to your last guess), and Share adds it to the grid. Boards played before timing was added show no time.
+
+## Audio mode
+
+Audio is the second way to play. Instead of reading hints, you name the song from a short clip of it. The game window has a **Classic | Audio** switch in its header, and it remembers the last mode you used. `/trackerdle audio` opens the game window straight on Audio. A channel card's **Play now** button opens that card's mode: Audio cards open Audio. The nightly results message labels its buttons **Play Audio · tracker** when it lists several trackers. Audio plays in the game window only.
+
+- Every tracker has one mystery song a day, the same for everyone, new at midnight New York time. It is always a **full leak** (OG File, Full, Tagged or Edited), never a snippet or partial.
+- You get 6 tries. The first clip is 0.1 seconds, and the clips grow: 0.1, 0.5, 1, 2, 5 and 15 seconds. Every clip starts at the same point, somewhere in the first half of the song.
+- **Skip** or a wrong guess uses a try and unlocks the next, longer clip. You can replay any clip you've unlocked. Guess a song from the suggestions, aliases too.
+- A wrong guess from the same era as the answer shows 🟨. Squares: 🟩 right, 🟥 wrong, ⬛ skipped.
+- Some days a tracker has no playable clip. That day doesn't count: no loss, and your streak stays.
+- **Unlimited ⭐** works like in Classic: once you finish a tracker's daily Audio, **Play another** gives a random song. It needs server or user [Premium](/administration/premium) and never changes your daily stats.
+- Audio has its own stats, streaks and leaderboard, separate from Classic. In the chat, `/trackerdle stats`, `/trackerdle leaderboard` and `/trackerdle history` add an Audio section when there is Audio data.
+- Channel cards are titled "Trackerdle Audio" and show a strip of 6 squares. The nightly results message gets an Audio section too.
 
 ## The hints
 
