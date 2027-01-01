@@ -5,7 +5,7 @@ description: "Download from links, check audio files, and look up songs."
 
 ## Download from a link
 
-`/download <link>` sends the file back to the channel. It works with SoundCloud, TikTok, X, Pillowcase, ExoShare, imgur.gg, pixeldrain, Google Drive and catbox links. Krakenfiles and Mega links can't be downloaded (Krakenfiles asks for a captcha on every download, Mega encrypts its files). `/x style` picks how X posts look: an embed or a card.
+`/download <link>` sends the file back to the channel. It works with SoundCloud, TikTok, X, Instagram, Bluesky, Pinterest, Snapchat (Spotlight and public stories), Twitch clips, Streamable, Medal, Bandcamp tracks, Audius, Vocaroo, Pillowcase, ExoShare, imgur.gg, pixeldrain, Google Drive and catbox links. Instagram, Bluesky and Pinterest posts need a video: picture posts can't be downloaded. Krakenfiles and Mega links can't be downloaded (Krakenfiles asks for a captcha on every download, Mega encrypts its files). `/x style` picks how X posts look: an embed or a card.
 
 Shortcuts: send `@Soundcheck <link>`, or right-click any message with a link and pick **Apps → Download media**.
 
@@ -20,7 +20,9 @@ YouTube downloads aren't available. YouTube blocks the servers Soundcheck runs o
 | `/spotify`, `/spotify info` | Spotify search, or details for a Spotify link |
 | `/soundcloud`, `/soundcloud info` | SoundCloud search, or details for a SoundCloud link |
 | `/youtube`, `/youtube info` | YouTube search, or details for a video |
-| `/tiktok`, `/x` | A TikTok or X profile |
+| `/tiktok user`, `/x user`, `/snapchat user` | A TikTok, X or Snapchat profile |
+| `/snapchat story` | Someone's current public Snapchat story, one snap at a time. Private accounts can't be shown |
+| `/snapchat highlights` | The highlights saved to someone's Snapchat profile |
 
 ## Check an audio file
 
