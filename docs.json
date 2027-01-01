@@ -87,6 +87,19 @@
       "website": "https://soundcheckbot.xyz"
     }
   },
+  "seo": {
+    "metatags": {
+      "theme-color": "#010101"
+    }
+  },
+  "thumbnails": {
+    "preset": "classic",
+    "appearance": "dark",
+    "surface": "neutral",
+    "fonts": {
+      "family": "Unbounded"
+    }
+  },
   "appearance": {
     "default": "dark"
   },
