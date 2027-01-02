@@ -16,6 +16,9 @@ Updates to Soundcheck, newest first. Ask about any of them in the [support serve
 
 ### Changed
 
+- `/exiftool` is now `/metadata`, and `@Soundcheck exiftool` still works. The result has a new card: type, quality, length and size at the top, and a section you can open for each of ExifTool's groups, like File, MPEG, ID3 and Composite. Cover art is in the group it belongs to, a photo has its own section.
+- `/metadata` has a "…" menu: open the file, download its cover or image, download every tag as text, or edit the tags of an MP3 or M4A.
+- `/metadata` without a file or link now tells you to add one.
 - `/tracker` song cards: each link has a second line with the site and what's known about it, like "Pillowcase · MP3 · 2.9 MB" for files or "Spotify · Drake · 4:56" for songs. Other links show their site.
 - `/tracker` song cards no longer have a **Play** button. `/play` with its `tracker` option still plays a tracker's songs.
 - `/tracker` cards: every availability and quality has its own colored dot, like green for Original File and light blue for Lossless. Values outside the usual list get a white dot. Music video and tracklist cards show them too.
